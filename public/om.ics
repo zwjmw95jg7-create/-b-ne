@@ -401,17 +401,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:om-188173@om-calendar.github.io
-DTSTAMP:20261021T135544Z
+DTSTAMP:20261130T165637Z
 CREATED:20261021T135544Z
-LAST-MODIFIED:20261021T135544Z
+LAST-MODIFIED:20261130T165637Z
 SEQUENCE:0
 DTSTART:20261129T140000Z
 DTEND:20261129T154500Z
 SUMMARY:Auxerre - OM · DAZN / Ligue 1+
 DESCRIPTION:Auxerre - Olympique Marseille\nCompétition : Ligue 1 (2026-202
- 7)\nChaîne TV : DAZN / Ligue 1+\nLieu : Stade de l'Abbé-Deschamps\n\nSou
- rces : https://fixtur.es/en/team/olympique-marseille · https://www.footme
- rcato.net/programme-tv/club/om
+ 7)\nChaîne TV : DAZN / Ligue 1+\nLieu : Stade de l'Abbé-Deschamps\nScore
+  : 0-2\n\nSources : https://fixtur.es/en/team/olympique-marseille · https
+ ://www.footmercato.net/programme-tv/club/om
 LOCATION:Stade de l'Abbé-Deschamps
 URL:https://www.footmercato.net/live/4884563088237631607-auxerre-vs-marseil
  le
