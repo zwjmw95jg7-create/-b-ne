@@ -926,6 +926,30 @@
       "sequence": 1,
       "created": "2026-10-21T13:55:44+00:00",
       "last_modified": "2026-10-28T05:54:06+00:00"
+    },
+    "216624": {
+      "source_id": "216624",
+      "uid": "om-216624@om-calendar.github.io",
+      "home": "US Castanet",
+      "away": "Olympique Marseille",
+      "competition": "Coupe de France 2026-2027",
+      "competition_fr": "Coupe de France",
+      "start": "2026-12-20T13:45:00+00:00",
+      "end": "2026-12-20T15:30:00+00:00",
+      "time_known": true,
+      "channels": [
+        "logo bein carre",
+        "France 3"
+      ],
+      "summary": "US Castanet - OM · logo bein carre / France 3",
+      "description": "US Castanet - Olympique Marseille\nCompétition : Coupe de France (2026-2027)\nChaîne TV : logo bein carre / France 3\nLieu : US Castanet\n\nSources : https://fixtur.es/en/team/olympique-marseille · https://www.footmercato.net/programme-tv/club/om",
+      "location": "US Castanet",
+      "url": "https://www.footmercato.net/live/2367445782736567650-castanet-vs-marseille",
+      "ics_status": "CONFIRMED",
+      "fingerprint": "7cce0b8d7b588ce6e373e1c2803f5d6916e827392ea29480473bfe3612b438e8",
+      "sequence": 0,
+      "created": "2026-12-09T18:58:50+00:00",
+      "last_modified": "2026-12-09T18:58:50+00:00"
     }
   }
 }
