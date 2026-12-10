@@ -499,17 +499,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:om-216624@om-calendar.github.io
-DTSTAMP:20261209T185850Z
+DTSTAMP:20261210T205450Z
 CREATED:20261209T185850Z
-LAST-MODIFIED:20261209T185850Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T205450Z
+SEQUENCE:1
 DTSTART:20261220T134500Z
 DTEND:20261220T153000Z
-SUMMARY:US Castanet - OM · logo bein carre / France 3
+SUMMARY:US Castanet - OM · Bein Sports 2 / France 3
 DESCRIPTION:US Castanet - Olympique Marseille\nCompétition : Coupe de Fran
- ce (2026-2027)\nChaîne TV : logo bein carre / France 3\nLieu : US Castane
- t\n\nSources : https://fixtur.es/en/team/olympique-marseille · https://ww
- w.footmercato.net/programme-tv/club/om
+ ce (2026-2027)\nChaîne TV : Bein Sports 2 / France 3\nLieu : US Castanet\
+ n\nSources : https://fixtur.es/en/team/olympique-marseille · https://www.
+ footmercato.net/programme-tv/club/om
 LOCATION:US Castanet
 URL:https://www.footmercato.net/live/2367445782736567650-castanet-vs-marsei
  lle
@@ -518,7 +518,7 @@ TRANSP:OPAQUE
 CATEGORIES:Coupe de France
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:US Castanet - OM · logo bein carre / France 3
+DESCRIPTION:US Castanet - OM · Bein Sports 2 / France 3
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
