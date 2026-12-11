@@ -450,17 +450,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:om-211269@om-calendar.github.io
-DTSTAMP:20261021T135544Z
+DTSTAMP:20261211T215845Z
 CREATED:20261021T135544Z
-LAST-MODIFIED:20261021T135544Z
+LAST-MODIFIED:20261211T215845Z
 SEQUENCE:0
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:OM - Celta de Vigo · Canal + Foot
 DESCRIPTION:Olympique Marseille - Celta de Vigo\nCompétition : Ligue Europ
- a (2026-2027)\nChaîne TV : Canal + Foot\nLieu : Stade Vélodrome\n\nSourc
- es : https://fixtur.es/en/team/olympique-marseille · https://www.footmerc
- ato.net/programme-tv/club/om
+ a (2026-2027)\nChaîne TV : Canal + Foot\nLieu : Stade Vélodrome\nScore :
+  1-1\n\nSources : https://fixtur.es/en/team/olympique-marseille · https:/
+ /www.footmercato.net/programme-tv/club/om
 LOCATION:Stade Vélodrome
 URL:https://www.footmercato.net/live/2692215475459777945-marseille-vs-celta
  -vigo
